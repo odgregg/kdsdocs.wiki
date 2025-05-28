@@ -25,8 +25,7 @@ This is intended to be community help and guidance for utilising and discovering
 * [[Getting Started]]
     * [[Unpacking expansions]]
     * [[Other items included]]
+    * [[Customising the play area]]
 * [[Showdown Phase]]
 * [[Settlement Phase]]
 * [[Hunt Phase]]
-
-* [[Customising the play area]]
