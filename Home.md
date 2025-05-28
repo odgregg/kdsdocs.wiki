@@ -20,10 +20,13 @@ This is intended to be community help and guidance for utilising and discovering
 ### Some suggested pages to develop
 
 * [[Purchase Options]]
-* [[Expansions]]
-* [[Master Key]]
+    * [[Expansions]]
+    * [[Master Key]]
 * [[Getting Started]]
-* [[Other items included]]
+    * [[Unpacking expansions]]
+    * [[Other items included]]
 * [[Showdown Phase]]
 * [[Settlement Phase]]
 * [[Hunt Phase]]
+
+* [[Customising the play area]]
