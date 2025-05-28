@@ -27,6 +27,10 @@ This is intended to be community help and guidance for utilising and discovering
     * Installing KDS
     * Unpacking expansions
     * Other items included
+        * Camera
+        * Pen
+        * Stone Cloud
+        * Snow Globe
     * Customising the play area
     * [[Keyboard Shortcuts]]
 * [[Showdown Phase]]
