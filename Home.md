@@ -20,6 +20,7 @@ This is intended to be community help and guidance for utilising and discovering
 ### Some suggested pages to develop
 
 * [[Purchase Options]]
+    * [[Dwelling Key]]
     * [[Expansions]]
     * [[Master Key]]
 * [[Getting Started]]
