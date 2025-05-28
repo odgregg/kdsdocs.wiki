@@ -23,6 +23,7 @@ This is intended to be community help and guidance for utilising and discovering
     * [[Expansions]]
     * [[Master Key]]
 * [[Getting Started]]
+    * [[Installing KDS]]
     * [[Unpacking expansions]]
     * [[Other items included]]
     * [[Customising the play area]]
