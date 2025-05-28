@@ -20,14 +20,14 @@ This is intended to be community help and guidance for utilising and discovering
 ### Some suggested pages to develop
 
 * [[Purchase Options]]
-    * [[Dwelling Key]]
-    * [[Expansions]]
-    * [[Master Key]]
+    * Dwelling Key
+    * Expansions
+    * Master Key
 * [[Getting Started]]
-    * [[Installing KDS]]
-    * [[Unpacking expansions]]
-    * [[Other items included]]
-    * [[Customising the play area]]
+    * Installing KDS
+    * Unpacking expansions
+    * Other items included
+    * Customising the play area
     * [[Keyboard Shortcuts]]
 * [[Showdown Phase]]
 * [[Settlement Phase]]
