@@ -27,7 +27,7 @@ This is intended to be community help and guidance for utilising and discovering
     * Installing KDS
     * Unpacking expansions
     * Other items included
-        * Camera
+        * [[Camera]]
         * Pen
         * Stone Cloud
         * Snow Globe
