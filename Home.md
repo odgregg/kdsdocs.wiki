@@ -25,6 +25,7 @@ This is intended to be community help and guidance for utilising and discovering
     * Master Key
 * [[Getting Started]]
     * Installing KDS
+    * [[Entering your game room]]
     * Unpacking expansions
     * Other items included
         * [[Eyeclops Camera]]
