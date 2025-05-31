@@ -31,6 +31,8 @@ This is intended to be community help and guidance for utilising and discovering
         * [[Eyeclops Camera]]
         * Pen
         * Stone Cloud
+        * Crafting Table
+        * Dwelling Keys
         * Snow Globe
     * Customising the play area
     * [[Keyboard Shortcuts]]
