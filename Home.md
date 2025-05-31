@@ -26,7 +26,7 @@ This is intended to be community help and guidance for utilising and discovering
 * [[Getting Started]]
     * Installing KDS
     * [[Entering your game room]]
-    * Unpacking expansions
+    * [[Unpacking expansions]]
     * Other items included
         * [[Eyeclops Camera]]
         * Pen
