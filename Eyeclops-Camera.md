@@ -21,7 +21,8 @@ You can click on the name of the photo (currently the date and time stamp) and c
 
 Clicking on Restore Table will confirm that you want to continue. WARNING! This will reset the room to the state it was in the photo.
 
-![image](https://github.com/user-attachments/assets/ffc48308-0de4-4e26-9fe1-30182337602b)
+![image](https://github.com/user-attachments/assets/2351d94c-6553-4c58-88ca-793680d92e46)
+
 
 
 
