@@ -29,7 +29,7 @@ This is intended to be community help and guidance for utilising and discovering
     * [[Unpacking expansions]]
     * Other items included
         * [[Eyeclops Camera]]
-        * Pen
+        * Ghost Pen
         * Stone Cloud
         * Crafting Table
         * Dwelling Keys
