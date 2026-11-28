@@ -5,6 +5,8 @@
 1. Press Windows + R to bring up the run dialog
 1. Enter the following and press enter: %LocalAPPDATA%\Kingdom Death Simulator\Paint Jobs
 
+NOTE: I haven't confirmed if this folder exists before you save your first paint job. Can anyone confirm this?
+
 NOTE: You should probably backup the files in this folder in case you overwrite the wrong file later.
 
 
