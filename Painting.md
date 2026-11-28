@@ -22,7 +22,7 @@ Note: The BIN file is the only file you should share. The paired JSON file conta
 
 So, to share the paint job you supply the xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx.bin file and specify the expansion->miniature that it's for.
 
-I suggest you name the file <expansion>-<miniature>.bin so it's easy to identify. Some examples
+I suggest you name the file \<expansion\>-\<miniature\>.bin so it's easy to identify. Some examples
 * Core Game-Erza.bin
 * Red Witches Expansion-Red Witches Male Armor A.bin
 
