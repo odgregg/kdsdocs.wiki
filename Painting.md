@@ -20,6 +20,13 @@ Note: The BIN file is the only file you should share. The paired JSON file conta
     <img width="185" height="74" alt="image" src="https://github.com/user-attachments/assets/f0ec23e4-02ed-4112-8f31-1f3f48dee71f" />
 1. Copy the BIN file that was just updated in the Paint Jobs folder. You can confirm it's the correct one by opening the matching JSON file and checking that the description matches the model you want to share.
 
+So, to share the paint job you supply the xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx.bin file and specify the expansion->miniature that it's for.
+
+I suggest you name the file <expansion>-<miniature>.bin so it's easy to identify. Some examples
+* Core Game-Erza.bin
+* Red Witches Expansion-Red Witches Male Armor A.bin
+
+
 
 ## Importing paint jobs
 
@@ -30,7 +37,8 @@ You first need to identify your personal ID for the miniature you are planning t
 1. Select the desk
 1. Select the miniature you want to paint/import (select the Expansion->Miniature)
 1. Save the paint job (this will create your local JSON and BIN files)
-1. Go to the Paint Jobs folder. There should be two files that have just been created/updated (sort the files by modified date to make them easier to identify)
+1. Go to the Paint Jobs folder. There should be two files that have just been created/updated (sort the files by modified date to make them easier to identify)  
+    <img width="533" height="128" alt="image" src="https://github.com/user-attachments/assets/d1dc9761-0561-4edd-8cd9-f1a89f56e757" />
 1. Copy the GUID from the file name and rename the downloaded/shared BIN file to that GUID
 1. Copy that file to the Paint Jobs folder to overwrite
 1. Back in KDS, switch to a different model then switch back to the one you just imported. You should see the newly imported paint job
