@@ -26,9 +26,9 @@ If you want to verify this take a copy of the BIN file and change the extension 
 
 So, to share the paint job you supply the xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx.bin file and specify the expansion->miniature that it's for.
 
-I suggest you name the file \<expansion\>-\<miniature\>.bin so it's easy to identify. Some examples
-* Core Game-Erza.bin
-* Red Witches Expansion-Red Witches Male Armor A.bin
+I suggest you name the file \<artist\>-\<expansion\>-\<miniature\>.bin so it's easy to identify. Some examples
+* Odgregg-Core Game-Erza.bin
+* PaperBag-Red Witches Expansion-Red Witches Male Armor A.bin
 
 
 
