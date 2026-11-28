@@ -7,7 +7,7 @@
 
 NOTE: I haven't confirmed if this folder exists before you save your first paint job. Can anyone confirm this?
 
-NOTE: You should probably backup the files in this folder in case you overwrite the wrong file later.
+NOTE: Backup the files in this folder in case you overwrite the wrong file later. 
 
 
 ## Sharing paint jobs
