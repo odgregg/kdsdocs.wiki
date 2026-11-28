@@ -13,6 +13,8 @@ NOTE: Backup the files in this folder in case you overwrite the wrong file later
 ## Sharing paint jobs
 Note: The BIN file is the only file you should share. The paired JSON file contains your email address, so you probably don't want to share that publicly.
 
+If you want to verify this take a copy of the BIN file and change the extension from BIN to ZIP. You can now open it as a ZIP file and inspect the files it contains.
+
 1. Go into KDS
 1. Enter the painting room in the basement (through the last door on the left before entering the main game room)
 1. Select the desk
