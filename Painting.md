@@ -14,8 +14,10 @@ Note: The BIN file is the only file you should share. The paired JSON file conta
 1. Go into KDS
 1. Enter the painting room in the basement (through the last door on the left before entering the main game room)
 1. Select the desk
-1. Select the miniature you want to paint/import (select the Expansion->Miniature)
-1. Save the paint job (this will create your local JSON and BIN files)
+1. Select the miniature you want to paint/import (select the Expansion->Miniature)  
+    <img width="518" height="221" alt="image" src="https://github.com/user-attachments/assets/727e83a4-f363-419d-8a99-9e8f7932ca2d" />
+1. Save the paint job (this will create your local JSON and BIN files)  
+    <img width="185" height="74" alt="image" src="https://github.com/user-attachments/assets/f0ec23e4-02ed-4112-8f31-1f3f48dee71f" />
 1. Copy the BIN file that was just updated in the Paint Jobs folder. You can confirm it's the correct one by opening the matching JSON file and checking that the description matches the model you want to share.
 
 
@@ -31,3 +33,4 @@ You first need to identify your personal ID for the miniature you are planning t
 1. Go to the Paint Jobs folder. There should be two files that have just been created/updated (sort the files by modified date to make them easier to identify)
 1. Copy the GUID from the file name and rename the downloaded/shared BIN file to that GUID
 1. Copy that file to the Paint Jobs folder to overwrite
+1. Back in KDS, switch to a different model then switch back to the one you just imported. You should see the newly imported paint job
