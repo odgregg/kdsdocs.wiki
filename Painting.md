@@ -1,3 +1,7 @@
+
+
+# Sharing paint jobs
+
 ## Find the Paint Jobs folder
 
 ### Windows
@@ -10,7 +14,7 @@ NOTE: I haven't confirmed if this folder exists before you save your first paint
 NOTE: Backup the files in this folder in case you overwrite the wrong file later. 
 
 
-## Sharing paint jobs
+## Exporting paint jobs
 Note: The BIN file is the only file you should share. The paired JSON file contains your email address, so you probably don't want to share that publicly.
 
 If you want to verify this take a copy of the BIN file and change the extension from BIN to ZIP. You can now open it as a ZIP file and inspect the files it contains.
@@ -46,3 +50,20 @@ You first need to identify your personal ID for the miniature you are planning t
 1. Copy the GUID from the file name and rename the downloaded/shared BIN file to that GUID
 1. Copy that file to the Paint Jobs folder to overwrite
 1. Back in KDS, switch to a different model then switch back to the one you just imported. You should see the newly imported paint job
+
+
+# Painting tips
+
+When using a brush
+* Double click water pot to instantly rinse and dry brush
+* Hold shift to reduce the size/flow of the brush
+* Paint, and particularly wash, is affected by gravity. It will flow in down in accordance with whatever angle you have the miniature rotated at.
+
+Water/Paint pots
+* Right click to bring up options. eg. reset colour, get fresh water
+* The water will get discoloured as you use it (right click to refresh it as above)
+
+Use the layers
+* To provide better access to the underneath recesses of the miniature turn off the base layer by clicking it
+NOTE: If you put wash on the miniature when the base is hidden, the wash will flow onto the base.
+
