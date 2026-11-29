@@ -54,10 +54,17 @@ You first need to identify your personal ID for the miniature you are planning t
 
 # Painting tips
 
+Undo:
+* There is only one undo level. If you are unhappy with something just painted, decide if you want to undo it immediately or not before proceeding.
+* You can backup the local file after you save the miniature if you want a checkpoint before trying something more major.
+
 When using a brush
 * Double click water pot to instantly rinse and dry brush
 * Hold shift to reduce the size/flow of the brush
 * Paint, and particularly wash, is affected by gravity. It will flow in down in accordance with whatever angle you have the miniature rotated at.
+
+Air brush
+* The dot in the centre of the air brush circle determines the point on the miniature you are aiming at. Keeping that within a close part of the miniature makes it less likely that you will air brush parts behind it. As soon as that dot moves off the close part it will start spraying directly on whatever part it has now moved on to.
 
 Water/Paint pots
 * Right click to bring up options. eg. reset colour, get fresh water
