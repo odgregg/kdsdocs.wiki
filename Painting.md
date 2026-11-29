@@ -65,6 +65,8 @@ When using a brush
 
 Air brush
 * The dot in the centre of the air brush circle determines the point on the miniature you are aiming at. Keeping that within a close part of the miniature makes it less likely that you will air brush parts behind it. As soon as that dot moves off the close part it will start spraying directly on whatever part it has now moved on to.
+
+Primer
 * Use the [ ] (square brackets) keys to change the size of the primer spray
 
 Water/Paint pots
