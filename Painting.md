@@ -58,7 +58,13 @@ Undo:
 * There is only one undo level. If you are unhappy with something just painted, decide if you want to undo it immediately or not before proceeding.
 * You can backup the local file after you save the miniature if you want a checkpoint before trying something more major.
 
-When using a brush
+Switching tools
+* Hold Q to activate the hairdryer
+* Press the number key for the tool you want to switch to.  
+    <img width="542" alt="image" src="https://github.com/user-attachments/assets/89cfd6f8-7c20-4193-ba77-5d4565d506a4" />
+
+
+Paint brush
 * Double click water pot to instantly rinse and dry brush
 * Hold shift to reduce the size/flow of the brush
 * Paint, and particularly wash, is affected by gravity. It will flow in down in accordance with whatever angle you have the miniature rotated at.
