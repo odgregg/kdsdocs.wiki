@@ -79,7 +79,7 @@ Primer
 
 Water/Paint pots
 * Right click to bring up options. eg. reset colour, get fresh water
-* The water will get discoloured as you use it (right click to refresh it as above)
+* The water will get discoloured as you use it (right click to refresh it as above, or press F)
 
 Use the layers
 * To provide better access to the underneath recesses of the miniature turn off the base layer by clicking it
