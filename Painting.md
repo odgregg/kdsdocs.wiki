@@ -74,7 +74,7 @@ Air brush
 * Use Z and C to adjust the trigger (or shift+wheel)
 * Press V to toggle the spray from above setting
 * The air brush (and normal brushes) have a maximum capacity.
-  * Think of the bars as being 100% full of only that component. The pot has a total capacity of only 100%, so once the combined total reaches 100% you can't add anymore paint, water or retarder.  
+  * Think of the full paint or water bars as being 100% full of only that component. The pot has a total capacity of only 100%, so once the combined total of paint and water reaches 100% you can't add anymore paint, water or retarder.  
   * So in this example, when you click on the retarder to try and add some to the pot nothing will happen  
     <img width="150"  alt="image" src="https://github.com/user-attachments/assets/64ef12ef-c931-4883-b453-17a0d5c54167" />
   * Spray some of the paint onto the paper towel to make room and then you can add retarder  
