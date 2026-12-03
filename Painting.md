@@ -73,6 +73,15 @@ Air brush
 * The dot in the centre of the air brush circle determines the point on the miniature you are aiming at. Keeping that within a close part of the miniature makes it less likely that you will air brush parts behind it. As soon as that dot moves off the close part it will start spraying directly on whatever part it has now moved on to.
 * Use Z and C to adjust the trigger (or shift+wheel)
 * Press V to toggle the spray from above setting
+* The air brush (and normal brushes) have a maximum capacity.
+  * Think of the bars as being 100% full of only that component. The pot has a total capacity of only 100%, so once the combined total reaches 100% you can't add anymore paint, water or retarder.  
+  * So in this example, when you click on the retarder to try and add some to the pot nothing will happen  
+    <img width="150"  alt="image" src="https://github.com/user-attachments/assets/64ef12ef-c931-4883-b453-17a0d5c54167" />
+  * Spray some of the paint onto the paper towel to make room and then you can add retarder  
+    <img width="131" height="57" alt="image" src="https://github.com/user-attachments/assets/fa7ec7ea-22a0-44e4-8233-68ae9b479aed" />
+  * NOTE: Retarder seems to be counted in the water total
+
+
 
 Primer
 * Use the [ ] (square brackets) keys to change the size of the primer spray
